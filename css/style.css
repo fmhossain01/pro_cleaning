@@ -139,6 +139,8 @@ a {
   justify-content: space-between;
   align-items: center;
   margin-top: 75px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #36b864;
 }
 .service_head h2 {
   width: 536px;
@@ -150,16 +152,47 @@ a {
 .service_head .r8 {
   width: 433px;
 }
-.service_head .r8 span{
-    font-size: 20px;
-    line-height: auto;
-    font-weight: 600;
-    color: #111d15;
-    padding: 12px 0;
+.service_head .r8 span {
+  font-size: 20px;
+  line-height: auto;
+  font-weight: 600;
+  color: #111d15;
+  padding: 12px 0;
 }
-.service_head .r8 p{
-    font-size: 16px;
-    line-height: 150%;
-    font-weight: 400;
-    color: #666666;
+.service_head .r8 p {
+  font-size: 16px;
+  margin-top: 9px;
+  line-height: 150%;
+  font-weight: 400;
+  color: #666666;
+}
+.service_cards {
+  display: flex;
+  gap: 22.5px;
+  align-items: center;
+  margin-top: 30px;
+}
+.service_card {
+  width: 552.5px;
+}
+.service_card img {
+  width: 100%;
+}
+.sc_content {
+  padding-top: 12px;
+  padding-bottom: 22.5px;
+}
+.sc_content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 120%;
+  color: #111d15;
+  padding-bottom: 12px ;
+}
+.sc_content p{
+  color: #666666;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 150%;
+  padding: 10px 0;
 }
